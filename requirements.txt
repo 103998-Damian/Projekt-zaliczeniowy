@@ -1,0 +1,10 @@
+mlflow==2.22.4
+numpy==1.26.4
+pandas
+scikit-learn
+matplotlib
+tqdm
+pillow
+opencv-python
+pyyaml
+protobuf<5
